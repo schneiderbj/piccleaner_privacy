@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PicCleaner – Datenschutzerklärung / Privacy Policy</title>
+  <style>
+    :root { --blue: #1565c0; --bg: #f7f9fc; --card: #ffffff; --text: #1c2430; --muted: #5a6577; --border: #e3e8f0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 32px 16px; line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
+    h1 { margin-top: 0; font-size: 24px; color: var(--blue); }
+    h2 { margin-top: 28px; font-size: 18px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .notice { background: #f0f6ff; border-left: 4px solid var(--blue); padding: 12px 16px; border-radius: 8px; margin: 16px 0; }
+    a { color: var(--blue); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Datenschutzerklärung / Privacy Policy</h1>
+    <p class="muted">App: <strong>PicCleaner</strong> (<code>eu.piccleaner.app</code>) · Stand: Dezember 2026</p>
+
+    <div class="notice">
+      <strong>Kurzfassung:</strong> PicCleaner analysiert deine Fotos und Videos zu 100 % lokal auf deinem Gerät. Es werden keine Fotos, Videos oder Dateinamen auf fremde Server hochgeladen. Es gibt keine Werbung und keine Werbe-Tracker.
+    </div>
+
+    <h2>Deutsch (DE / CH / AT)</h2>
+    <h3>1. Lokale Medienanalyse</h3>
+    <p>PicCleaner greift ausschliesslich mit deiner ausdrücklichen Berechtigung (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code> bzw. <code>READ_EXTERNAL_STORAGE</code>) über das Android-System (MediaStore) lokal auf deine Galerie zu. Alle Berechnungen für exakte Dubletten (SHA-256), ähnliche Bilder (dHash), Unschärfe-Erkennung und doppelte Videos finden ausschliesslich im Arbeitsspeicher deines Geräts statt.</p>
+
+    <h3>2. Löschen &amp; 30-Tage-Papierkorb</h3>
+    <p>Gelöschte Elemente werden über die offizielle Android-Systemfunktion (<code>MediaStore.createTrashRequest</code>) zunächst in den 30-Tage-System-Papierkorb verschoben und können dort wiederhergestellt werden. Eine endgültige Löschung erfolgt erst nach deiner ausdrücklichen Bestätigung im System-Dialog.</p>
+
+    <h3>3. Firebase (EU-Standort europe-west3) &amp; Kontingent-Verwaltung</h3>
+    <p>Zur Verwaltung des Gratis-Kontingents (20 kostenlose Bereinigungen), des Pro-Status sowie zum Missbrauchsschutz nutzt PicCleaner Google Firebase (Anonymous Authentication, Cloud Firestore im Rechenzentrum <code>europe-west3</code> Frankfurt/EU sowie Firebase App Check / Play Integrity). Dabei werden nur eine anonyme technische Nutzer-ID und Zählerstände (ohne Namen, E-Mail-Adresse oder Medieninhalte) verarbeitet.</p>
+
+    <h3>4. Google Play Billing &amp; In-App Updates</h3>
+    <p>Käufe und Abonnements (Monats-Abo, Jahres-Abo, Lifetime) werden ausschliesslich über Google Play Billing abgewickelt. PicCleaner erhält keine Zahlungsdaten wie Kreditkartennummern. Zur Bereitstellung von App-Updates nutzt PicCleaner zudem die Google Play In-App-Update-API.</p>
+
+    <h3>5. Deine Rechte</h3>
+    <p>Du kannst die App-Berechtigungen jederzeit in den Android-Systemeinstellungen widerrufen oder die App inklusive aller lokalen Daten deinstallieren. Ergänzend gelten unsere <a href="terms.html">Nutzungsbedingungen &amp; der Haftungsausschluss</a>.</p>
+
+    <hr style="border:none;border-top:1px solid var(--border);margin:32px 0;" />
+
+    <h2>English</h2>
+    <h3>1. On-Device Media Analysis</h3>
+    <p>PicCleaner accesses your gallery locally via Android MediaStore only after you grant permission. All duplicate, similarity, blur, and video analyses run 100% on your device. No photos, videos, or personal media files are ever uploaded.</p>
+
+    <h3>2. Safe Deletion &amp; 30-Day System Trash</h3>
+    <p>Cleaned items are moved to Android's 30-day system trash using <code>MediaStore.createTrashRequest</code> and are only permanently removed after your explicit system confirmation.</p>
+
+    <h3>3. Firebase (EU region europe-west3)</h3>
+    <p>For managing your free quota, Pro entitlement, and abuse prevention, PicCleaner uses Firebase Anonymous Authentication, Cloud Firestore (<code>europe-west3</code>, Frankfurt, EU), and Firebase App Check. No names, emails, or media files are stored.</p>
+
+    <h3>4. Google Play Billing &amp; Updates</h3>
+    <p>Purchases and subscriptions are processed exclusively by Google Play. PicCleaner never accesses your payment details. In-app updates are provided via Google Play Core.</p>
+
+    <p class="muted" style="margin-top:24px;"><a href="terms.html">Nutzungsbedingungen &amp; Haftungsausschluss / Terms of Use &amp; Disclaimer →</a></p>
+  </div>
+</body>
+</html>
