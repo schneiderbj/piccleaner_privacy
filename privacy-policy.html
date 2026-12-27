@@ -32,7 +32,8 @@
     <p>Gelöschte Elemente werden über die offizielle Android-Systemfunktion (<code>MediaStore.createTrashRequest</code>) zunächst in den 30-Tage-System-Papierkorb verschoben und können dort wiederhergestellt werden. Eine endgültige Löschung erfolgt erst nach deiner ausdrücklichen Bestätigung im System-Dialog.</p>
 
     <h3>3. Firebase (EU-Standort europe-west3) &amp; Kontingent-Verwaltung</h3>
-    <p>Zur Verwaltung des Gratis-Kontingents (20 kostenlose Bereinigungen), des Pro-Status sowie zum Missbrauchsschutz nutzt PicCleaner Google Firebase (Anonymous Authentication, Cloud Firestore im Rechenzentrum <code>europe-west3</code> Frankfurt/EU sowie Firebase App Check / Play Integrity). Dabei werden nur eine anonyme technische Nutzer-ID und Zählerstände (ohne Namen, E-Mail-Adresse oder Medieninhalte) verarbeitet.</p>
+    <p>Zur Verwaltung des Gratis-Kontingents (50 kostenlose Bereinigungen), des Pro-Status sowie zum Missbrauchsschutz nutzt PicCleaner Google Firebase (Anonymous Authentication, Cloud Firestore im Rechenzentrum <code>europe-west3</code> Frankfurt/EU sowie Firebase App Check / Play Integrity). Dabei werden nur eine anonyme technische Nutzer-ID und Zählerstände (ohne Namen, E-Mail-Adresse oder Medieninhalte) verarbeitet.</p>
+    <p>Damit das Gratis-Kontingent nach einer Neuinstallation nicht von vorne beginnt, speichert PicCleaner den Zähler der bereits genutzten Gratis-Bereinigungen zusätzlich unter einem pseudonymen Geräteschlüssel. Dieser wird auf deinem Gerät als nicht umkehrbarer SHA-256-Hashwert aus der Android-Gerätekennung (ANDROID_ID, nur für PicCleaner gültig) berechnet; die Kennung selbst wird nie übertragen. Zweck ist ausschliesslich der Missbrauchsschutz (Art. 6 Abs. 1 lit. f DSGVO). Es findet kein Tracking, keine Werbung und keine Weitergabe an Dritte statt.</p>
 
     <h3>4. Google Play Billing &amp; In-App Updates</h3>
     <p>Käufe und Abonnements (Monats-Abo, Jahres-Abo, Lifetime) werden ausschliesslich über Google Play Billing abgewickelt. PicCleaner erhält keine Zahlungsdaten wie Kreditkartennummern. Zur Bereitstellung von App-Updates nutzt PicCleaner zudem die Google Play In-App-Update-API.</p>
@@ -51,6 +52,7 @@
 
     <h3>3. Firebase (EU region europe-west3)</h3>
     <p>For managing your free quota, Pro entitlement, and abuse prevention, PicCleaner uses Firebase Anonymous Authentication, Cloud Firestore (<code>europe-west3</code>, Frankfurt, EU), and Firebase App Check. No names, emails, or media files are stored.</p>
+    <p>So that the free quota does not restart after a reinstall, PicCleaner additionally stores the number of used free cleanups under a pseudonymous device key. This key is computed on your device as an irreversible SHA-256 hash of the Android device identifier (ANDROID_ID, scoped to PicCleaner only); the identifier itself is never transmitted. It is used solely for fraud and abuse prevention (Art. 6(1)(f) GDPR). There is no tracking, no advertising, and no sharing with third parties.</p>
 
     <h3>4. Google Play Billing &amp; Updates</h3>
     <p>Purchases and subscriptions are processed exclusively by Google Play. PicCleaner never accesses your payment details. In-app updates are provided via Google Play Core.</p>
